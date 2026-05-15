@@ -9,4 +9,4 @@ class GestorAltas:
         return self.modelo.agregar_paciente_doc(datos.model_dump())
 
     def guardar_tension(self, datos: TensionAltaEsquema):
-        return self.modelo.agregar_tension(datos.model_dump())
+        return self.modelo.agregar_tension_doc(datos.model_dump())

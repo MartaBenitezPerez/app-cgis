@@ -3,7 +3,7 @@ from vista.paginas import Paginas
 
 if __name__ == "__main__":
     root = tk.Tk()
-    root.title("App Sanitaria")
-    root.geometry("800x600")
-    Paginas(root)
+    root.title("Medical Manager v5.0")
+    root.geometry("1100x850")
+    app = Paginas(root)
     root.mainloop()
