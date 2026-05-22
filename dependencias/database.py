@@ -1,12 +1,9 @@
 from pymongo import MongoClient
 
-class Database:
-    def __init__(self):
-        self.client = MongoClient("mongodb://localhost:27017/")
-        self.db = self.client["my_app"]
+class ClientDatabase:
+    def __init__(self, uri="mongodb://localhost:27017/", db_name="my_app"):
+        self.client = MongoClient(uri)
+        self.db = self.client[db_name]
 
-    def pacientes(self):
-        return self.db["pacientes"]
-
-    def tensiones(self):
-        return self.db["tensiones"]
+    def obtener_coleccion(self, nombre_coleccion):
+        return self.db[nombre_coleccion]
